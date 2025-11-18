@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/proj.android.iml" filepath="$PROJECT_DIR$/.idea/modules/proj.android.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/proj.android.MissinGword.iml" filepath="$PROJECT_DIR$/.idea/modules/app/proj.android.MissinGword.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/proj.android.MissinGword.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/proj.android.MissinGword.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/proj.android.MissinGword.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/proj.android.MissinGword.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/proj.android.MissinGword.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/proj.android.MissinGword.unitTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-158355910/proj.android.libcocos2dx.iml" filepath="$PROJECT_DIR$/.idea/modules/-158355910/proj.android.libcocos2dx.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-697151076/proj.android.libcocos2dx.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/-697151076/proj.android.libcocos2dx.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-697151076/proj.android.libcocos2dx.main.iml" filepath="$PROJECT_DIR$/.idea/modules/-697151076/proj.android.libcocos2dx.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-697151076/proj.android.libcocos2dx.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/-697151076/proj.android.libcocos2dx.unitTest.iml" />
+    </modules>
+  </component>
+</project>
